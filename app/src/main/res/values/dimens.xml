@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text sizes -->
+    <dimen name="text_title">30sp</dimen>
+    <dimen name="text_section">23sp</dimen>
+    <dimen name="text_body_lg">18sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_body_sm">15sp</dimen>
+    <dimen name="text_caption">14sp</dimen>
+    <dimen name="text_small">12sp</dimen>
+
+    <!-- Radii -->
+    <dimen name="radius_xl">25dp</dimen>
+    <dimen name="radius_lg">18dp</dimen>
+    <dimen name="radius_md">10dp</dimen>
+
+    <!-- Elevations -->
+    <dimen name="elevation_high">10dp</dimen>
+    <dimen name="elevation_mid">9dp</dimen>
+
+    <!-- Poster sizes -->
+    <dimen name="poster_large_w">300dp</dimen>
+    <dimen name="poster_large_h">420dp</dimen>
+    <dimen name="poster_small_w">140dp</dimen>
+    <dimen name="poster_small_h">200dp</dimen>
+    <dimen name="poster_mini_w">40dp</dimen>
+    <dimen name="poster_mini_h">60dp</dimen>
+
+    <!-- Cast -->
+    <dimen name="cast_photo_size">50dp</dimen>
+
+    <!-- Carousel -->
+    <dimen name="carousel_height">440dp</dimen>
+    <dimen name="horizontal_slider_height">270dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">7dp</dimen>
+    <dimen name="spacing_md">15dp</dimen>
+    <dimen name="spacing_lg">20dp</dimen>
+    <dimen name="spacing_xl">30dp</dimen>
+
+    <!-- Back button position -->
+    <dimen name="back_button_top">30dp</dimen>
+    <dimen name="back_button_left">5dp</dimen>
+    <dimen name="back_button_size">55dp</dimen>
+</resources>

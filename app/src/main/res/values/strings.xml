@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MovieApp</string>
+    <string name="title_cartelera">Cartelera</string>
+    <string name="label_popular">Popular</string>
+    <string name="label_top_rated">Top Rated</string>
+    <string name="label_upcoming">Upcoming</string>
+    <string name="label_mis_favoritos">Mis Favoritos</string>
+    <string name="btn_limpiar">Limpiar</string>
+    <string name="label_historia">Historia</string>
+    <string name="label_presupuesto">Presupuesto</string>
+    <string name="label_actores">Actores</string>
+    <string name="desc_poster">Poster de la pelicula</string>
+    <string name="desc_back_button">Volver atras</string>
+    <string name="desc_star_rating">Rating de la pelicula</string>
+    <string name="desc_favorite_icon">Icono de favorito</string>
+    <string name="error_loading">Error al cargar peliculas</string>
+    <string name="empty_favorites">No hay favoritos todavia</string>
+    <string name="rating_format">%.1f</string>
+    <string name="no_overview">Sin descripcion disponible</string>
+    <string name="no_budget">No disponible</string>
+</resources>
